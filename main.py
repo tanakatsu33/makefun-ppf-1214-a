@@ -15,7 +15,7 @@ EXAMPLE = (
     "on matte stone, seamless #F4F1EC background, "
     "5600K softbox at 10 o'clock + white reflector opposite, soft contact shadow, "
     "45-degree three-quarter angle, camera at mid-height, 85mm, f/8, ISO 100, "
-    "premium e-commerce style, true color, razor-sharp label, 4:5."
+    "premium e-commerce style, true color, razor-sharp label, 4:5, no hands/props/text."
 )
 # Keep the two labelled parts on one line, separated by exactly one space.
 TEXT = FORMULA + " " + EXAMPLE

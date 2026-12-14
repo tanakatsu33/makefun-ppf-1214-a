@@ -10,4 +10,4 @@ A reusable fill-in product photo prompt formula with every photographic decision
 MAKEFUN_OUTPUT_DIR=/tmp/product-photo-output python3 main.py
 ```
 
-Writes the fixed 709-character, 96-word prompt to `entry.txt` in `MAKEFUN_OUTPUT_DIR` (default: `/output`), without a trailing newline. Uses only the Python standard library and checks the competition's text limits before writing.
+Writes the fixed 730-character, 98-word prompt to `entry.txt` in `MAKEFUN_OUTPUT_DIR` (default: `/output`), without a trailing newline. Uses only the Python standard library and checks the competition's text limits before writing.
